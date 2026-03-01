@@ -1,0 +1,1 @@
+image_alpha = 1; // Hráč je zase plně vidět a může dostat další ránu
